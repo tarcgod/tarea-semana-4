@@ -1,0 +1,6 @@
+Básicamente, permite que la comunidad tenga independencia total para resolver sus
+problemas locales exactamente a su medida, sin tener que pagar costosas licencias ni
+depender de los cambios o caprichos de grandes empresas tecnológicas. Al usar tecnologías
+abiertas y populares como Node.js, el desarrollo es mucho más económico, se protege la
+privacidad de los datos locales y cualquier persona o programador puede sumarse a colaborar,
+mejorar el código o replicar la herramienta en otros barrios de la ciudad.
